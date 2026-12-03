@@ -5,7 +5,7 @@
 **Self-taught developer & community manager from Iran**
 She/They · Also known as *Vjvc*
 
-[🌐 Portfolio](https://vjvc.vercel.app) · [💻 GitHub](https://github.com/ArminArtt)
+[🌐 Portfolio](https://vjvc.vercel.app) · [💻 GitHub](https://github.com/v7vc)
 
 </div>
 
@@ -31,8 +31,8 @@ I started programming three years ago and quickly fell in love with both front-e
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ArminArtt&show_icons=true&theme=radical" width="48%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArminArtt&layout=compact&theme=radical" width="48%" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=v7vc&show_icons=true&theme=radical&count_private=true" width="48%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=v7vc&layout=compact&theme=radical" width="48%" alt="Top languages" />
 </p>
 
 ## 📫 Let's Connect
