@@ -3,7 +3,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi,+I'm+Armin+👋;Developer+%26+Community+Manager;Building+bots,+sites+%26+communities)](https://git.io/typing-svg)
 
 **Self-taught developer & community manager from Iran**
-She/They · Also known as *Vjvc*
+He/They · Also known as *Vjvc*
 
 <a href="https://vjvc.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <img src="https://img.shields.io/badge/Discord-vjvc-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: vjvc" />
