@@ -31,8 +31,13 @@ I started programming three years ago and quickly fell in love with both front-e
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=v7vc&show_icons=true&theme=radical&count_private=true" width="48%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=v7vc&layout=compact&theme=radical" width="48%" alt="Top languages" />
+  <img src="https://img.shields.io/github/followers/v7vc?style=for-the-badge&logo=github&color=8b5cf6" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/v7vc?style=for-the-badge&logo=github&color=8b5cf6" alt="Stars" />
+  <img src="https://img.shields.io/github/languages/count/v7vc/v7vc?style=for-the-badge&color=8b5cf6" alt="Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=v7vc&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## 📫 Let's Connect
