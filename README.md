@@ -5,7 +5,8 @@
 **Self-taught developer & community manager from Iran**
 She/They · Also known as *Vjvc*
 
-[🌐 Portfolio](https://vjvc.vercel.app) · [💻 GitHub](https://github.com/v7vc)
+<a href="https://vjvc.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<img src="https://img.shields.io/badge/Discord-vjvc-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: vjvc" />
 
 </div>
 
@@ -32,14 +33,20 @@ I started programming three years ago and quickly fell in love with both front-e
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/v7vc?style=for-the-badge&logo=github&color=8b5cf6" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/v7vc?style=for-the-badge&logo=github&color=8b5cf6" alt="Stars" />
-  <img src="https://img.shields.io/github/languages/count/v7vc/v7vc?style=for-the-badge&color=8b5cf6" alt="Languages" />
+  <img src="https://komarev.com/ghpvc/?username=v7vc&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=v7vc&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
 
+## 🌱 Currently
+
+- 💬 Open to Discord bot & website freelance work
+
 ## 📫 Let's Connect
 
-Check out my work at **[vjvc.vercel.app](https://vjvc.vercel.app)**, or find me on social media as **Armin, Vjvc**.
+<p align="center">
+  <a href="https://vjvc.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Discord-vjvc-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: vjvc" />
+</p>
