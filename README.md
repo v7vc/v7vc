@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi,+I'm+Armin+👋;Developer+%26+Community+Manager;Building+bots,+sites+%26+communities)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi,+I'm+Vjvc+👋;Developer+%26+Community+Manager;Building+bots,+sites+%26+communities)](https://git.io/typing-svg)
 
 **Self-taught developer & community manager from Iran**
 He/They · Also known as *Vjvc*
